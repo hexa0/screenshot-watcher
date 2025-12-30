@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "chokidar": "^5.0.0"
+  },
+  "scripts": {
+    "start": "bun run index.js"
+  }
+}
